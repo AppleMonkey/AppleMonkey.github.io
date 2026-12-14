@@ -13,6 +13,22 @@
   <link href="css/site.css" rel="stylesheet" />
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path class="fill" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path class="fill" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 6.5L3 12l5.5 5.5M15.5 6.5L21 12l-5.5 5.5"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3.5l9 4.75-9 4.75-9-4.75z"/><path d="M3 12.5l9 4.75 9-4.75"/><path d="M3 16.5l9 4.75 9-4.75"/></symbol>
+      <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3.5 18a8.5 8.5 0 1 1 17 0"/><path d="M12 18l4.5-5.5"/></symbol>
+      <symbol id="i-ship" viewBox="0 0 24 24"><path d="M12 15V3.5M7 8.5l5-5 5 5"/><path d="M4 14.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4.5"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.8-3.4 8-8 9-4.6-1-8-4.2-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+      <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M2.5 12h4l3-7 4.5 14 3-7h4.5"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4.5h16v11H9.5L4 20z"/></symbol>
+    </defs>
+  </svg>
   <a class="skip" href="#experience">Skip to experience</a>
 
   <header class="hero">
@@ -21,10 +37,10 @@
         <h1 class="name">Ahmad<br />Al-Attal</h1>
         <p class="role">Senior mobile engineer. I build iOS, Flutter and React&nbsp;Native apps that millions of people use to bank, order food and stay connected.</p>
         <ul class="contact">
-          <li><a href="mailto:ahmad.alattal@gmail.com">ahmad.alattal@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/ahmadalattal/">LinkedIn</a></li>
-          <li><a href="https://github.com/AppleMonkey">GitHub</a></li>
-          <li class="place">Dubai, UAE</li>
+          <li><a href="mailto:ahmad.alattal@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>ahmad.alattal@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/ahmadalattal/"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+          <li><a href="https://github.com/AppleMonkey"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+          <li class="place"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Dubai, UAE</li>
         </ul>
       </div>
       <img class="portrait" src="assets/img/profile.jpg" width="400" height="400"
@@ -64,6 +80,7 @@
             <h3>Wuduh <span class="where">Amman</span></h3>
             <p class="title">Senior cross-platform mobile engineer</p>
             <p class="when"><time datetime="2026-02">Feb 2026</time> to now</p>
+            <ul class="stack" aria-label="Platforms"><li>React Native</li><li>iOS</li><li>Android</li></ul>
           </header>
           <ul>
             <li>Own the mobile architecture and technical direction for the Resync platform, across React Native and native iOS and Android code, accountable for scalability, performance and release readiness.</li>
@@ -81,10 +98,12 @@
             <h3>Talabat <span class="where">Delivery Hero, Dubai</span></h3>
             <p class="title">Senior mobile engineer</p>
             <p class="when"><time datetime="2022-02">Feb 2022</time> to <time datetime="2025-12">Dec 2025</time></p>
+            <ul class="stack" aria-label="Platforms"><li>Flutter</li><li>iOS</li><li>Go</li></ul>
           </header>
           <ul>
             <li>Played a major part in Talabat's move to Flutter, delivering hybrid iOS/Flutter modules for the high-traffic menu experience.</li>
             <li>Optimized UI rendering and backend orchestration, making the app faster and more stable at peak hours.</li>
+            <li>Contributed to Talabat's backend services in Go, working across the API and the app that uses it.</li>
             <li>Improved logging and observability for Flutter modules, cutting time to resolve issues and strengthening SLO reliability.</li>
             <li>Introduced Riverpod/Bloc state management and modular architecture so many teams could build in parallel.</li>
             <li>Profiled with DevTools and Instruments to remove frame drops and memory waste.</li>
@@ -98,13 +117,13 @@
             <h3>Emirates NBD <span class="where">Dubai</span></h3>
             <p class="title">Senior iOS developer</p>
             <p class="when"><time datetime="2018-12">Dec 2018</time> to <time datetime="2022-02">Feb 2022</time></p>
+            <ul class="stack" aria-label="Platforms"><li>iOS</li><li>SwiftUI</li></ul>
           </header>
           <ul>
             <li>Built high-security banking features for the ENBD X app.</li>
             <li>Implemented secure sign-in with Face ID, encryption and compliance-driven security layers.</li>
             <li>Helped launch Liv, the mobile-first digital bank for Saudi Arabia.</li>
             <li>Improved accessibility and the UI with Dynamic Type, Dark Mode and SwiftUI prototypes.</li>
-            <li>Prototyped cross-platform features in React Native for internal evaluations and architecture decisions.</li>
           </ul>
         </article>
 
@@ -113,6 +132,7 @@
             <h3>Aswaq <span class="where">E-commerce, Dubai</span></h3>
             <p class="title">Senior iOS developer</p>
             <p class="when"><time datetime="2017-09">Sep 2017</time> to <time datetime="2018-11">Nov 2018</time></p>
+            <ul class="stack" aria-label="Platforms"><li>iOS</li></ul>
           </header>
           <ul>
             <li>Delivered major UI and UX improvements to the shopping experience.</li>
@@ -125,6 +145,7 @@
             <h3>Riyad Bank <span class="where">via SBM, Riyadh</span></h3>
             <p class="title">Senior iOS developer</p>
             <p class="when"><time datetime="2016-01">Jan 2016</time> to <time datetime="2017-09">Sep 2017</time></p>
+            <ul class="stack" aria-label="Platforms"><li>iOS</li><li>watchOS</li><li>IBM MobileFirst</li></ul>
           </header>
           <ul>
             <li>Built hybrid banking features with Swift, Objective-C and IBM MobileFirst.</li>
@@ -137,6 +158,7 @@
             <h3>Mobily <span class="where">Telecom, Riyadh</span></h3>
             <p class="title">Senior iOS developer</p>
             <p class="when"><time datetime="2012-02">Feb 2012</time> to <time datetime="2016-01">Jan 2016</time></p>
+            <ul class="stack" aria-label="Platforms"><li>iOS</li></ul>
           </header>
           <ul>
             <li>Built several enterprise iOS apps for operations, training and customer self-service.</li>
@@ -150,20 +172,20 @@
     <section class="block" aria-labelledby="skills-h">
       <h2 id="skills-h">Skills</h2>
       <dl class="body skills">
-        <div><dt>Languages and frameworks</dt><dd>Swift, Objective-C, Flutter, Dart, React Native, JavaScript, TypeScript</dd></div>
-        <div><dt>Architecture</dt><dd>Clean Architecture, MVVM, modular apps, Riverpod, Bloc</dd></div>
-        <div><dt>Performance</dt><dd>Flutter DevTools, Xcode Instruments, memory and rendering optimization</dd></div>
-        <div><dt>Delivery</dt><dd>Fastlane, GitHub Actions, TestFlight, Firebase App Distribution</dd></div>
-        <div><dt>Security</dt><dd>SSL pinning, encryption, Secure Enclave, jailbreak detection</dd></div>
-        <div><dt>Monitoring</dt><dd>Crashlytics, Sentry, logging and observability</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Languages and frameworks</dt><dd>Swift, Objective-C, Flutter, Dart, React Native, JavaScript, TypeScript, Go</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Architecture</dt><dd>Clean Architecture, MVVM, modular apps, Riverpod, Bloc</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="#i-gauge"/></svg>Performance</dt><dd>Flutter DevTools, Xcode Instruments, memory and rendering optimization</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="#i-ship"/></svg>Delivery</dt><dd>Fastlane, GitHub Actions, TestFlight, Firebase App Distribution</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Security</dt><dd>SSL pinning, encryption, Secure Enclave, jailbreak detection</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="#i-pulse"/></svg>Monitoring</dt><dd>Crashlytics, Sentry, logging and observability</dd></div>
       </dl>
     </section>
 
     <section class="block" aria-labelledby="edu-h">
       <h2 id="edu-h">Education and languages</h2>
       <div class="body facts">
-        <p><strong>BSc in Computer Science</strong>, Princess Sumaya University for Technology, Amman, 2010</p>
-        <p><strong>Arabic</strong> native, <strong>English</strong> advanced</p>
+        <p><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg><span><strong>BSc in Computer Science</strong>, Princess Sumaya University for Technology, Amman, 2010</span></p>
+        <p><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span><strong>Arabic</strong> native, <strong>English</strong> advanced</span></p>
       </div>
     </section>
   </main>
@@ -171,7 +193,7 @@
   <footer class="end">
     <div class="end-inner">
       <p class="end-line">Building a mobile team, or need someone to steady one?</p>
-      <a class="end-cta" href="mailto:ahmad.alattal@gmail.com">Email Ahmad</a>
+      <a class="end-cta" href="mailto:ahmad.alattal@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email Ahmad</a>
     </div>
   </footer>
 
