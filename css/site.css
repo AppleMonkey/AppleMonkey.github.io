@@ -88,7 +88,7 @@ body::before {
 .hero-top {
   display: grid;
   grid-template-columns: auto 1fr;
-  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  column-gap: clamp(1rem, 4vw, 3.5rem);
   align-items: start;
 }
 .hero-text { display: contents; }
@@ -332,10 +332,6 @@ main {
 /* ---------- Small screens ---------- */
 
 @media (max-width: 760px) {
-  .hero-top { grid-template-columns: 1fr; }
-  .photo { order: -1; width: 7.5rem; }
-  .hero-top .photo { margin-top: 0; margin-bottom: 1.25rem; }
-  .hero-top .photo, .hero-top .name { grid-column: 1 / -1; grid-row: auto; }
   .bar { gap: 2px; }
   .s6 { min-width: 0; }
   .seg a { padding: 0; }
