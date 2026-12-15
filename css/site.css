@@ -114,12 +114,36 @@ body::before {
 .contact a, .contact .place { display: inline-flex; align-items: center; gap: 0.4em; }
 .contact .place { color: var(--slate); font-weight: 400; }
 
-.portrait {
-  width: clamp(9rem, 20vw, 15rem);
-  height: auto;
+/* Photo as an app icon: the home-screen squircle rather than a plain rounded square,
+   lifted off the tile background with a soft blue shadow, and cooled slightly so its
+   warm floor tones sit with the page's blues. */
+.photo {
+  width: clamp(10rem, 21vw, 16.5rem);
+  filter: drop-shadow(0 16px 24px rgba(18, 57, 94, 0.2)) drop-shadow(0 2px 4px rgba(18, 57, 94, 0.12));
+}
+.photo-shape {
+  position: relative;
   aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 1.75rem; /* echoes an app icon */
+  overflow: hidden;
+  background: var(--s2);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M11 0H89C96.5 0 100 3.5 100 11V89C100 96.5 96.5 100 89 100H11C3.5 100 0 96.5 0 89V11C0 3.5 3.5 0 11 0Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M11 0H89C96.5 0 100 3.5 100 11V89C100 96.5 96.5 100 89 100H11C3.5 100 0 96.5 0 89V11C0 3.5 3.5 0 11 0Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+/* Cool grade over the photo */
+.photo-shape::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, var(--s3), var(--s5));
+  mix-blend-mode: soft-light;
+  opacity: 0.45;
+  pointer-events: none;
+}
+/* Slight zoom crops the dark strip along the source photo's left edge */
+.portrait {
+  display: block;
+  width: 108%; max-width: none; height: auto;
+  margin: -3% 0 0 -6%;
+  filter: saturate(0.9) contrast(1.04);
 }
 
 /* Career bar */
@@ -301,7 +325,7 @@ main {
 
 @media (max-width: 760px) {
   .hero-top { grid-template-columns: 1fr; }
-  .portrait { order: -1; width: 7.5rem; border-radius: 1.4rem; }
+  .photo { order: -1; width: 7.5rem; }
   .bar { gap: 2px; }
   .s6 { min-width: 0; }
   .seg a { padding: 0; }
@@ -313,7 +337,7 @@ main {
 
 @media print {
   body { background: #fff; font-size: 11pt; }
-  .skip, .career, .end-cta, .portrait, .ic { display: none; }
+  .skip, .career, .end-cta, .photo, .ic { display: none; }
   body::before { display: none; }
   .block { break-inside: avoid-page; padding: 1.2rem 0; }
   .block h2 { position: static; }
