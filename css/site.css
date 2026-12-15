@@ -20,6 +20,7 @@
   --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   --text: "Source Serif 4", Georgia, serif;
 
+  --name-size: clamp(3.5rem, 12vw, 9.5rem);
   --wrap: 72rem;
   --gutter: clamp(1.25rem, 4vw, 3rem);
 }
@@ -83,22 +84,28 @@ body::before {
   padding: clamp(3rem, 9vw, 7rem) var(--gutter) clamp(2.5rem, 6vw, 4.5rem);
 }
 
+/* Photo and name share the first row; the bio and contact links run below from the left edge. */
 .hero-top {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: clamp(1.5rem, 5vw, 4rem);
-  align-items: end;
+  grid-template-columns: auto 1fr;
+  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
 }
+.hero-text { display: contents; }
+.hero-top .photo { grid-column: 1; grid-row: 1; margin-top: calc(var(--name-size) * 0.055); }
+.hero-top .name { grid-column: 2; grid-row: 1; }
+.hero-top .role, .hero-top .contact { grid-column: 1 / -1; }
 
 .name {
   margin: 0;
-  font: 800 clamp(3.5rem, 12vw, 9.5rem)/0.86 var(--display);
+  font: 800 var(--name-size)/0.86 var(--display);
   font-variation-settings: "opsz" 96;
   letter-spacing: -0.045em;
 }
 
 .role {
-  max-width: 34ch;
+  max-width: 64ch;
+  text-wrap: pretty;
   margin: 1.5rem 0 1.25rem;
   font-size: clamp(1.2rem, 2.1vw, 1.45rem);
   line-height: 1.45;
@@ -118,7 +125,8 @@ body::before {
    lifted off the tile background with a soft blue shadow, and cooled slightly so its
    warm floor tones sit with the page's blues. */
 .photo {
-  width: clamp(10rem, 21vw, 16.5rem);
+  /* Same height as the two lines of the name, from cap top to baseline */
+  width: calc(var(--name-size) * 1.58);
   filter: drop-shadow(0 16px 24px rgba(18, 57, 94, 0.2)) drop-shadow(0 2px 4px rgba(18, 57, 94, 0.12));
 }
 .photo-shape {
@@ -326,6 +334,8 @@ main {
 @media (max-width: 760px) {
   .hero-top { grid-template-columns: 1fr; }
   .photo { order: -1; width: 7.5rem; }
+  .hero-top .photo { margin-top: 0; margin-bottom: 1.25rem; }
+  .hero-top .photo, .hero-top .name { grid-column: 1 / -1; grid-row: auto; }
   .bar { gap: 2px; }
   .s6 { min-width: 0; }
   .seg a { padding: 0; }
