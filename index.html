@@ -202,6 +202,13 @@
   </footer>
 
   <script>
+    // Always open at the top: don't restore the old scroll position or jump to a #section on refresh.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.addEventListener('load', function () {
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    });
+
     // Size each career segment by its real length in months; the current role grows with time.
     (function () {
       var toM = function (s) {
